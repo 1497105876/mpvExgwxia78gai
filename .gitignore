@@ -14,4 +14,4 @@ app/release
 /app/fdroid/
 /app/playstore/
 /woaini
-app/libs/.kotlin/
+app/libs/
